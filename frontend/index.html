@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChartApp</title>
+
+    <link rel="stylesheet" href="css/layout.css">
+
+    <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+    <script src="vendor/lightweight-charts.js"></script>
+</head>
+<body>
+    <div id="app-container">
+        <div id="top-bar">
+            <div id="top-left">
+                <input
+                    type="text"
+                    id="ticker-input"
+                    placeholder="Enter ticker"
+                    autocomplete="off"
+                >
+
+                <select id="timeframe-select">
+                    <option value="1m">1m</option>
+                    <option value="5m">5m</option>
+                    <option value="15m">15m</option>
+                    <option value="30m">30m</option>
+                    <option value="Daily">Daily</option>
+                    <option value="Weekly">Weekly</option>
+                    <option value="Monthly">Monthly</option>
+                </select>
+
+                <select id="chart-type-select">
+                    <option value="candlestick">Candlestick</option>
+                </select>
+
+                <button id="ema-button" type="button">EMA 20</button>
+            </div>
+        </div>
+
+        <div id="chart-container"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
